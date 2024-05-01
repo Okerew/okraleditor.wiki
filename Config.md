@@ -7,7 +7,7 @@ _______________________
 On the browser version
 ------------------------
 Install tamper monkey create new script and copy this into it
-`
+```
 // ==UserScript==
 // @name         New Userscript
 // @namespace    https://okraleditor.glitch.me/
@@ -24,6 +24,6 @@ Install tamper monkey create new script and copy this into it
 
      //Here is your config
 })();
-`
+```
 ___________________
 Then save this script.
