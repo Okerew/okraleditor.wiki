@@ -4,14 +4,14 @@ You can simply edit the config.js before running setup.py or building the app ma
 _______________________
 On the browser version
 ------------------------
-Install tamper monkey create new script and copy this into it
+Install tampermonkey click add new script and copy this into it
 ```
 // ==UserScript==
-// @name         New Userscript
+// @name         OCE Config
 // @namespace    https://okraleditor.glitch.me/
 // @version      2024-05-01
-// @description  try to take over the world!
-// @author       You
+// @description  Config for OCE
+// @author       Okerew
 // @match        https://*/*
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @grant        none
