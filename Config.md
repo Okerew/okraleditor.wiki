@@ -1,5 +1,3 @@
-Config
------------------
 On dektop
 ---------------
 You can simply edit the config.js before running setup.py or building the app manually.
