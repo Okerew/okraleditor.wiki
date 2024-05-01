@@ -4,9 +4,8 @@ On dektop
 ---------------
 You can simply edit the config.js before running setup.py or building the app manually.
 _______________________
--------------------------
 On the browser version
-________________________
+------------------------
 Install tamper monkey create new script and copy this into it
 `
 // ==UserScript==
