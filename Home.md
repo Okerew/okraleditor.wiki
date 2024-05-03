@@ -1,5 +1,5 @@
 Welcome to the okraleditor wiki!
-You can see here how the okral code editor works.
+These is basicly a more detailed documentation.
 _____________________________________________________
 Editor built on top of js library ace.
 https://ace.c9.io/ and electron.
