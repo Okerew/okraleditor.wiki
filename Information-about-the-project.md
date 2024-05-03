@@ -1,6 +1,7 @@
 Project goals
 -----------------------
 The goal of this project is to allow for a lightweight web development focused code editor.
+<br>
 Mantaining an easy to understaund codebase.
 _______________________
 Projects Ideals
