@@ -7,5 +7,4 @@ Projects Ideals
 ----------------------
 The project will always stay opensource.
 I am not planning for monitazition of the project.
-----------------------
 
