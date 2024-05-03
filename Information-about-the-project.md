@@ -4,8 +4,9 @@ The goal of this project is to allow for a lightweight web development focused c
 <br>
 Mantaining an easy to understaund codebase.
 _______________________
-Projects Ideals
+Projects ideals
 ----------------------
 The project will always stay opensource.
+<br>
 I am not planning for monitazition of the project.
 
