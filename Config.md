@@ -12,15 +12,14 @@ Install tampermonkey click add new script and copy this into it
 // @version      2024-05-01
 // @description  Config for OCE
 // @author       Okerew
-// @match        https://*/*
+// @match        https://okraleditor.glitch.me/
 // @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
 // @grant        none
 // ==/UserScript==
 
 (function() {
     'use strict';
-
-     //Here is your config
+    // here is you config
 })();
 ```
 ___________________
