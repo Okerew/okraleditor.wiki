@@ -3,7 +3,7 @@ Extensions for the browser
 https://github.com/Okerew/okraleditorlibs
 If you want to upload your own make a pull request.
 _____________________
-Extensions for the electron version
+Extensions for electron
 --------------------
 If you want to create an extension for the electron version remember that instead of adding a <script> element like in the browser, tauri version.
 <br>
