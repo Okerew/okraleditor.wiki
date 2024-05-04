@@ -8,4 +8,4 @@ Some security notes
 -----------------
 Make sure that you have selected that it times out after selected days
 _________________
-If you are very paranoid about your safety use the desktop version
+If you are very paranoid about your safety alwas use the desktop version
