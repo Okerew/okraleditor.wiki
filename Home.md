@@ -10,4 +10,4 @@ How to use
 -------------------------------
 To start coding add tab or open a folder/file.
 <br>
-To see the output of running things open the console, on the desktop version developer tools.
+To see the output of running things open developer tools and navigate to console.
