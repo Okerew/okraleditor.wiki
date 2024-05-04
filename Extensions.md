@@ -6,9 +6,9 @@ If you want to upload your own make a pull request.
 _____________________
 Extensions for electron
 --------------------
-If you want to create an extension for the electron version remember that instead of adding a <script> element like in the browser, tauri version.
+There are two versions one the select directory in the tooltip allows to interact with the electron process.
 <br>
-They interact with the nodejs main electron process, so you will have to implement them differently than just script files to the html.
+The second in the index.html allows to interact with the website process.
 _____________________
 Extensions for tauri
 --------------------
