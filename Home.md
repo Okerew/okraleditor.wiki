@@ -2,8 +2,8 @@ Welcome to the okraleditor wiki!
 ------------------------------------
 This is basicly a more detailed documentation.
 _____________________________________________________
-Editor built on top of js library ace.
-https://ace.c9.io/ and electron.
+Editor built on top of js library ace -
+https://ace.c9.io/ and electron - https://www.electronjs.org.
 
 _____________________________________________
 How to use
