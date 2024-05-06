@@ -9,5 +9,3 @@ ________________
 Some security notes
 -----------------
 Make sure that you have selected that it times out after selected days
-_________________
-If you are very paranoid about your safety always use the desktop version
