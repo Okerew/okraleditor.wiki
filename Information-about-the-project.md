@@ -9,4 +9,5 @@ Projects ideals
 The project will always stay opensource.
 <br>
 I am not planning for monitazition of the project.
-
+<br>
+Security of the users matters very much.
