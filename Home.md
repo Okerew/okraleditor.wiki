@@ -14,3 +14,9 @@ To start coding add tab or open a folder/file.
 Click {i} to enter insert mode, keybinds act like in vim
 <br>
 To see the output of running things open developer tools and navigate to console.
+_______________________
+Repos
+--------------------------
+1. This one, main okraleditor repo
+2. oce-servers, backend servers for okraleditor
+3. okraleditorlibs, repository where extensions for the browser version are hosted
