@@ -1,6 +1,7 @@
 On dektop
 ---------------
-You can simply edit the config.js before running setup.py or building the app manually.
+Go into Documents --> OCE --> Config --> edit config.js with your config
+If OCE folder is not in documents create it and in it create Temps folder, Extensions, Config
 _______________________
 On the browser version
 ------------------------
