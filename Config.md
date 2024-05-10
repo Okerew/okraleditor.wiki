@@ -8,7 +8,7 @@ On the browser version
 ------------------------
 Create a new tab and add to it your config
 <br>
-Then go into settings --> save config
+Then go into settings --> Config Save
 ________________________
 Example config
 -----------------
