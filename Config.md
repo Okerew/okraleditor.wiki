@@ -26,3 +26,12 @@ Install tampermonkey click add new script and copy this into it
 ```
 ___________________
 Then save this script.
+_______________
+Example config
+-----------------
+```
+//Toggles dark theme
+toggleTheme();
+//Sets github token
+const token = '{yourtoken}';
+```
