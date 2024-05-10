@@ -6,27 +6,10 @@ If OCE folder is not in documents create it and in it create Temps folder, Exten
 _______________________
 On the browser version
 ------------------------
-Install tampermonkey click add new script and copy this into it
-```
-// ==UserScript==
-// @name         OCE Config
-// @namespace    https://okraleditor.glitch.me/
-// @version      2024-05-01
-// @description  Config for OCE
-// @author       Okerew
-// @match        https://okraleditor.glitch.me/
-// @icon         data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==
-// @grant        none
-// ==/UserScript==
-
-(function() {
-    'use strict';
-    // here is you config
-})();
-```
-___________________
-Then save this script.
-_______________
+Create a new tab and add to it your config
+<br>
+Then go into settings --> save config
+________________________
 Example config
 -----------------
 ```
