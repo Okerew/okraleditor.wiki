@@ -17,4 +17,6 @@ Example config
 toggleTheme();
 //Sets github token
 const token = '{yourtoken}';
+//Sets keyboard_mode to vim
+keyboard_mode = 'vim';
 ```
