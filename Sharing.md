@@ -8,6 +8,6 @@ Limtations
 --------------------------
 That does not mean it doesn't have limitations:
 <br>
-about 1980 character limit for all tabs
+It has a limit of characters, after a certain point it starts bugging out
 
 
