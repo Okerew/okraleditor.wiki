@@ -2,7 +2,7 @@ On dektop
 ---------------
 Go into Documents --> OCE --> Config --> edit config.js with your config
 <br>
-If OCE folder is not in documents create it and in it create Temps folder, Extensions, Config
+If OCE folder is not in documents create it and in it create Extensions, Config
 _______________________
 On the browser version
 ------------------------
