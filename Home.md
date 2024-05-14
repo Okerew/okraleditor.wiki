@@ -16,7 +16,12 @@ Click {i} to enter insert mode, keybinds act like in vim
 To see the output of running things open developer tools and navigate to console.
 _______________________
 Repos
---------------------------
+---------------------
 1. This one, main okraleditor repo
 2. oce-servers, backend servers for okraleditor
 3. okraleditorlibs, repository where extensions for the browser version are hosted
+__________________________
+Notes
+------------------
+1. Because of how Mac OS is built you will need to reinstall the editor every uptade.
+2. In documents make sure to create a folder OCE and in it folders Extensions, Config
