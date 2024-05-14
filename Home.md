@@ -5,7 +5,7 @@ _____________________________________________________
 Editor built on top of js library ace -
 https://ace.c9.io/ and electron - https://www.electronjs.org
 <br>
-Browser version uses cookies for essential things, for now saving config
+Browser version uses cookies for some features, for now saving config
 _____________________________________________
 How to use
 -------------------------------
