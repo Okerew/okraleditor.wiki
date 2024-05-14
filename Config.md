@@ -19,4 +19,72 @@ toggleTheme();
 const token = '{yourtoken}';
 //Sets keyboard_mode to vim
 keyboard_mode = 'vim';
+
+//Keybinds for desktop
+function runCodeKeyboard() {
+    // Get the runModal element
+    var runmodal = document.getElementById("runModal");
+
+    // Toggle its display style
+    if (runmodal.style.display === "block") {
+        runmodal.style.display = "none";
+    } else {
+        runmodal.style.display = "block";
+    }
+}
+
+document.addEventListener('keydown', function(event) {
+    if (event.ctrlKey && event.shiftKey && event.code === "KeyR") {
+        runCodeKeyboard();
+    }
+});
+
+function gitKeyboard() {
+    // Get the runModal element
+    var runmodal = document.getElementById("gitModal");
+
+    // Toggle its display style
+    if (runmodal.style.display === "block") {
+        runmodal.style.display = "none";
+    } else {
+        runmodal.style.display = "block";
+    }
+}
+
+document.addEventListener('keydown', function(event) {
+    if (event.ctrlKey && event.shiftKey && event.code === "KeyG") {
+        gitKeyboard();
+    }
+});
+
+function fileKeyboard() {
+    // Get the runModal element
+    var runmodal = document.getElementById("fileModal");
+
+    // Toggle its display style
+    if (runmodal.style.display === "block") {
+        runmodal.style.display = "none";
+    } else {
+        runmodal.style.display = "block";
+    }
+}
+
+document.addEventListener('keydown', function(event) {
+    if (event.ctrlKey && event.shiftKey && event.code === "KeyF") {
+        fileKeyboard();
+    }
+});
+
+document.addEventListener('keydown', function(event) {
+    if (event.ctrlKey && event.shiftKey && event.code === "KeyT") {
+        toggleTheme();
+    }
+})
+
+document.addEventListener('keydown', function(event) {
+    if (event.ctrlKey && event.shitKey && event.code === "KeyA") {
+        addTab();
+    }
+})
+
 ```
