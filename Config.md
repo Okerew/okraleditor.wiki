@@ -12,7 +12,7 @@ Then go into settings --> Config Save
 ________________________
 Example config
 -----------------
-```
+``` js
 //Toggles dark theme
 toggleTheme();
 //Sets github token
