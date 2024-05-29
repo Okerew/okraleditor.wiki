@@ -19,6 +19,10 @@ toggleTheme();
 const token = '{yourtoken}';
 //Sets keyboard_mode to vim
 keyboard_mode = 'vim';
+//Sets font family 
+fontFamily = "monospace";
+//Sets font size
+fontSize = "15px";
 
 //Keybinds for desktop
 function runCodeKeyboard() {
