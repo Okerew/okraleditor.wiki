@@ -23,6 +23,10 @@ keyboard_mode = 'vim';
 fontFamily = "monospace";
 //Sets font size
 fontSize = "15px";
+//Light theme
+light_theme = 'chrome';
+//Dark theme
+dark_theme = 'monokai';
 
 //Keybinds for desktop
 function runCodeKeyboard() {
