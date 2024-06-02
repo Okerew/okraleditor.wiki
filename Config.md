@@ -11,7 +11,7 @@ Create a new tab and add to it your config
 Then go into settings --> Config Save
 ________________________
 Example config
-<iframe width="560" height="315" src="https://www.youtube.com/embed/fhJJyKpZbAg?si=16ik1OsxXmdciWBO" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[Watch](https://youtu.be/fhJJyKpZbAg)
 -----------------
 ``` js
 //Toggles dark theme
