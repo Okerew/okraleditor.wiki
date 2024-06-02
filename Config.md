@@ -11,7 +11,8 @@ Create a new tab and add to it your config
 Then go into settings --> Config Save
 ________________________
 Example config
-[Watch](https://youtu.be/fhJJyKpZbAg)
+<br>
+[Youtube Video](https://youtu.be/fhJJyKpZbAg)
 -----------------
 ``` js
 //Toggles dark theme
