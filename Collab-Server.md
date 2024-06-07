@@ -5,3 +5,7 @@ _________
 Placeholder
 -------------
 Or you can use the placeholder if you want to fight with random people.
+__________
+Example
+----------
+[Watch Youtube Video](https://youtu.be/Qsb86_UE4IQ?si=-x5YlmyaMFX4BrVi)
