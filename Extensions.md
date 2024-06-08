@@ -10,6 +10,3 @@ There are two versions one the select directory in the tooltip allows to interac
 <br>
 The second in the index.html allows to interact with the website process.
 _____________________
-Extensions for tauri
---------------------
-They work like on the browser version you can also use the browser version's extensions by downloading.
