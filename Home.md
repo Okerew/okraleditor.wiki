@@ -6,6 +6,8 @@ Editor built on top of js library ace -
 https://ace.c9.io/ and electron - https://www.electronjs.org
 <br>
 Browser version uses cookies for some features, for now only saving config
+<br>
+Icons are from uxwing, iconfider.com (except for the app icon).
 _____________________________________________
 How to use
 -------------------------------
