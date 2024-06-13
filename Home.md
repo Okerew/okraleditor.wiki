@@ -28,7 +28,7 @@ __________________________
 Notes
 ------------------
 1. Because of how Mac OS is built you will need to reinstall the editor every uptade.
-2. In documents make sure to create a folder OCE and in it folders Extensions, Config
+2. In documents on desktop there should be a folder called OCE if not create it and in it Extensions, Config.
 3. If you are running on the desktop any server it is most likely working if the editor didn't output anything to make sure check the servers address
 4. You will have to enable system extensions on Mac OS for it to work.
 5. When using the browser version and running c++ or python there might be a neeed to wait for the running servers to load
