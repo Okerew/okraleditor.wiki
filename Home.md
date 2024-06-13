@@ -7,7 +7,7 @@ https://ace.c9.io/ and electron - https://www.electronjs.org
 <br>
 Browser version uses cookies for some features, for now only saving config
 <br>
-Icons are from uxwing, iconfider.com (except for the app icon).
+Some Icons are from uxwing, iconfider.com, svg repo.
 <br>
 [Download ](https://drive.proton.me/u/7/1FQJlPBwBBSHPDVEunqZ-MRDhiqsxc6uMBTq0qrPBH5FpI7mElAekyluip3M9XMm3IkFtUHo-5GlLvuoegjNYQ==/folder/q1K_17MHWx87vA2BkKVamoJNJSPVKSpx7IDqW7xMG4XQJxNDpsldUpDa6dFhj7-j6Bp5hjIMhaOksVlpf6XAhg==?r=/1FQJlPBwBBSHPDVEunqZ-MRDhiqsxc6uMBTq0qrPBH5FpI7mElAekyluip3M9XMm3IkFtUHo-5GlLvuoegjNYQ==/folder/RTHCtEr_SOa8zs2XTSOxOvp6PLBoPmUCVldiw41xNnmeO_UwseM6HwCzKSUmX5A_Rm9jtVAFN_p83UrFGeK_Yw==)
 _____________________________________________
