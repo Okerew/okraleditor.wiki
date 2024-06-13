@@ -8,6 +8,6 @@ Limtations
 --------------------------
 That does not mean it doesn't have limitations:
 <br>
-It has a limit of characters, after a certain point it starts bugging out
+It has a limit of characters, after a certain point it starts bugging out.
 
 
