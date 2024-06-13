@@ -9,6 +9,10 @@ On the browser version
 Create a new tab and add to it your config
 <br>
 Then go into settings --> Config Save
+<br>
+The config encryption server might not be on, to start it manually you can enter it's adress https://candle-cheerful-warlock.glitch.me/ 
+<br>
+If it returned Cannot get / it started correctly
 ________________________
 Example config
 <br>
