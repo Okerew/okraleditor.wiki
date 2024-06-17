@@ -6,4 +6,4 @@ Installation
 ------------------
 Copy the remote-server.js from [oce-servers](https://github.com/Okerew/oce-servers), install all required libraries, then run it with `node server.js`.
 <br>
-Then from the client side enter it adress and everything should be working.
+Then from the client side enter it's adress and everything should be working.
