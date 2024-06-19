@@ -24,6 +24,7 @@ Repos
 1. This one, main okraleditor repo
 2. oce-servers, backend servers for okraleditor
 3. okraleditorlibs, repository where extensions for the browser version are hosted
+4. android_app version website is hosted on https://hill-dazzling-number.glitch.me/
 __________________________
 Notes
 ------------------
