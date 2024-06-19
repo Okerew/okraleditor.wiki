@@ -9,6 +9,8 @@ Browser version uses cookies for some features, for now only saving config
 <br>
 Some Icons are from uxwing, iconfider.com, svg repo.
 <br>
+[Median.co](https://median.co) used for compiling the website to an android app
+<br>
 [Download ](https://drive.proton.me/u/7/1FQJlPBwBBSHPDVEunqZ-MRDhiqsxc6uMBTq0qrPBH5FpI7mElAekyluip3M9XMm3IkFtUHo-5GlLvuoegjNYQ==/folder/q1K_17MHWx87vA2BkKVamoJNJSPVKSpx7IDqW7xMG4XQJxNDpsldUpDa6dFhj7-j6Bp5hjIMhaOksVlpf6XAhg==?r=/1FQJlPBwBBSHPDVEunqZ-MRDhiqsxc6uMBTq0qrPBH5FpI7mElAekyluip3M9XMm3IkFtUHo-5GlLvuoegjNYQ==/folder/RTHCtEr_SOa8zs2XTSOxOvp6PLBoPmUCVldiw41xNnmeO_UwseM6HwCzKSUmX5A_Rm9jtVAFN_p83UrFGeK_Yw==)
 _____________________________________________
 How to use
