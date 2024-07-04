@@ -134,5 +134,4 @@
 | Ctrl-Alt-S                     | Command-Alt-S                  | Sort lines                     |
 | Ctrl-Shift-Up                  | Alt-Shift-Up                   | Modify number up               |
 | Ctrl-Shift-Down                | Alt-Shift-Down                 | Modify number down             |
-| Ctrl-Shift-B                   | Ctrl-Shift-B                   | Format selection (Beautify)    |
 | Ctrl-Shift-P                   | Command-Shift-P                | Enables zen mode               |
