@@ -17,9 +17,9 @@ How to use
 -------------------------------
 To start coding add tab or open a folder/file.
 <br>
-Click {i} to enter insert mode, keybinds act like in vim
-<br>
 To see the output of running things open developer tools and navigate to console.
+<br>
+Unless on android then output will be shown.
 _______________________
 Repos
 ---------------------
